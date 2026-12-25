@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this study and credit HistoricalData.net as the data source."
+type: software
+title: "SPY midpoint and fitted implied volatility by time to expiration and strike distance, July–December 2022"
+authors:
+  - name: "HistoricalData.net"
+    website: "https://historicaldata.net/"
+repository-code: "https://github.com/HistoricalData-net/option-volatility-research"
+version: "1.0.0"
+date-released: 2026-12-25
+license: MIT

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="550" viewBox="0 0 980 550" role="img" aria-labelledby="t d">
+<title id="t">Where do midpoint and fitted IV differ most?</title><desc id="d">SPY median absolute IV gaps by days to expiration and strike selection.</desc>
+<rect width="980" height="550" rx="16" fill="#f7fafc"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="36" y="39" font-size="15" text-anchor="start" font-weight="700" fill="#12649d">HISTORICALDATA.NET    /    OPTIONS RESEARCH</text>
+<text x="944" y="39" font-size="15" text-anchor="end" font-weight="700" fill="#4f6678">JUL – DEC 2022</text>
+<text x="36" y="86" font-size="32" text-anchor="start" font-weight="700" fill="#102b47">Where do midpoint and fitted IV differ most?</text>
+<text x="36" y="118" font-size="19" text-anchor="start" font-weight="400" fill="#4f6678">SPY calls and puts  ·  Median absolute gap in percentage points of annualized IV</text>
+<circle cx="43" cy="155" r="7" fill="#12649d"/>
+<text x="60" y="161" font-size="17" text-anchor="start" font-weight="700" fill="#12649d">All strikes</text>
+<rect x="201.5" y="148.5" width="13" height="13" fill="#bc4b22"/>
+<text x="225" y="161" font-size="17" text-anchor="start" font-weight="700" fill="#bc4b22">Strikes within 2% of spot</text>
+<path d="M36 181 L944 181" stroke="#d9e3ea" stroke-width="1"/>
+<text x="36" y="211" font-size="16" text-anchor="start" font-weight="700" fill="#4f6678">Days left</text>
+<text x="810" y="211" font-size="16" text-anchor="end" font-weight="700" fill="#12649d">All</text>
+<text x="944" y="211" font-size="16" text-anchor="end" font-weight="700" fill="#bc4b22">Near spot</text>
+<text x="170" y="211" font-size="15" text-anchor="middle" font-weight="400" fill="#4f6678">0.00</text>
+<path d="M170 222 L170 452" stroke="#d9e3ea" stroke-width="1"/>
+<text x="256" y="211" font-size="15" text-anchor="middle" font-weight="400" fill="#4f6678">0.05</text>
+<path d="M256 222 L256 452" stroke="#d9e3ea" stroke-width="1"/>
+<text x="342" y="211" font-size="15" text-anchor="middle" font-weight="400" fill="#4f6678">0.10</text>
+<path d="M342 222 L342 452" stroke="#d9e3ea" stroke-width="1"/>
+<text x="428" y="211" font-size="15" text-anchor="middle" font-weight="400" fill="#4f6678">0.15</text>
+<path d="M428 222 L428 452" stroke="#d9e3ea" stroke-width="1"/>
+<text x="514" y="211" font-size="15" text-anchor="middle" font-weight="400" fill="#4f6678">0.20</text>
+<path d="M514 222 L514 452" stroke="#d9e3ea" stroke-width="1"/>
+<text x="600" y="211" font-size="15" text-anchor="middle" font-weight="400" fill="#4f6678">0.25</text>
+<path d="M600 222 L600 452" stroke="#d9e3ea" stroke-width="1"/>
+<text x="686" y="211" font-size="15" text-anchor="middle" font-weight="400" fill="#4f6678">0.30</text>
+<path d="M686 222 L686 452" stroke="#d9e3ea" stroke-width="1"/>
+<text x="36" y="250" font-size="18" text-anchor="start" font-weight="700" fill="#102b47">1–7</text>
+<path d="M170 237 L430.06 237" stroke="#12649d" stroke-width="3"/>
+<circle cx="430.06" cy="237" r="7" fill="#12649d"/>
+<text x="810" y="250" font-size="18" text-anchor="end" font-weight="700" fill="#12649d">0.1512</text>
+<path d="M170 251 L257.72 251" stroke="#bc4b22" stroke-width="3"/>
+<rect x="251.22000000000003" y="244.5" width="13" height="13" fill="#bc4b22"/>
+<text x="944" y="250" font-size="18" text-anchor="end" font-weight="700" fill="#bc4b22">0.0510</text>
+<text x="36" y="296" font-size="18" text-anchor="start" font-weight="700" fill="#102b47">8–29</text>
+<path d="M170 283 L278.53 283" stroke="#12649d" stroke-width="3"/>
+<circle cx="278.53" cy="283" r="7" fill="#12649d"/>
+<text x="810" y="296" font-size="18" text-anchor="end" font-weight="700" fill="#12649d">0.0631</text>
+<path d="M170 297 L240.86 297" stroke="#bc4b22" stroke-width="3"/>
+<rect x="234.36" y="290.5" width="13" height="13" fill="#bc4b22"/>
+<text x="944" y="296" font-size="18" text-anchor="end" font-weight="700" fill="#bc4b22">0.0412</text>
+<text x="36" y="342" font-size="18" text-anchor="start" font-weight="700" fill="#102b47">30–60</text>
+<path d="M170 329 L256.69 329" stroke="#12649d" stroke-width="3"/>
+<circle cx="256.69" cy="329" r="7" fill="#12649d"/>
+<text x="810" y="342" font-size="18" text-anchor="end" font-weight="700" fill="#12649d">0.0504</text>
+<path d="M170 343 L235.7 343" stroke="#bc4b22" stroke-width="3"/>
+<rect x="229.2" y="336.5" width="13" height="13" fill="#bc4b22"/>
+<text x="944" y="342" font-size="18" text-anchor="end" font-weight="700" fill="#bc4b22">0.0382</text>
+<text x="36" y="388" font-size="18" text-anchor="start" font-weight="700" fill="#102b47">61–180</text>
+<path d="M170 375 L309.32 375" stroke="#12649d" stroke-width="3"/>
+<circle cx="309.32" cy="375" r="7" fill="#12649d"/>
+<text x="810" y="388" font-size="18" text-anchor="end" font-weight="700" fill="#12649d">0.0810</text>
+<path d="M170 389 L316.37 389" stroke="#bc4b22" stroke-width="3"/>
+<rect x="309.87" y="382.5" width="13" height="13" fill="#bc4b22"/>
+<text x="944" y="388" font-size="18" text-anchor="end" font-weight="700" fill="#bc4b22">0.0851</text>
+<text x="36" y="434" font-size="18" text-anchor="start" font-weight="700" fill="#102b47">181+</text>
+<path d="M170 421 L639.04 421" stroke="#12649d" stroke-width="3"/>
+<circle cx="639.04" cy="421" r="7" fill="#12649d"/>
+<text x="810" y="434" font-size="18" text-anchor="end" font-weight="700" fill="#12649d">0.2727</text>
+<path d="M170 435 L627.69 435" stroke="#bc4b22" stroke-width="3"/>
+<rect x="621.19" y="428.5" width="13" height="13" fill="#bc4b22"/>
+<text x="944" y="434" font-size="18" text-anchor="end" font-weight="700" fill="#bc4b22">0.2661</text>
+<path d="M36 469 L944 469" stroke="#d9e3ea" stroke-width="1"/>
+<text x="36" y="501" font-size="17" text-anchor="start" font-weight="400" fill="#102b47">Only rows with both IV values enter the medians. No expiration-day rows had a pair.</text>
+<text x="36" y="529" font-size="15" text-anchor="start" font-weight="400" fill="#4f6678">Source: HistoricalData.net free options sample  /  127 sessions  /  891,120 paired SPY rows</text>
+</g>
+</svg>
