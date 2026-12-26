@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="554" viewBox="0 0 960 554" role="img" aria-labelledby="t d">
+<title id="t">When midpoint IV is missing</title><desc id="d">SPY, July to December 2022. Fitted IV is present on 115,346 of 192,458 rows without midpoint IV.</desc>
+<rect width="960" height="554" rx="16" fill="#f7fafb"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="36" y="38" font-size="15" fill="#00796e" font-weight="700" text-anchor="start">HISTORICALDATA.NET     /     SPY OPTIONS     /     JUL–DEC 2022</text>
+<text x="36" y="88" font-size="36" fill="#132f46" font-weight="700" text-anchor="start">When midpoint IV is missing</text>
+<text x="36" y="125" font-size="21" fill="#132f46" font-weight="400" text-anchor="start">Fitted IV is available on 115,346 of 192,458 contract-days without midpoint IV.</text>
+<rect x="36" y="151" width="888.000" height="14" rx="3" fill="#deeaee"/>
+<rect x="36" y="151" width="532.206" height="14" rx="3" fill="#00796e"/>
+<text x="36" y="193" font-size="18" fill="#00796e" font-weight="700" text-anchor="start">59.9%   Fitted IV only</text>
+<text x="924" y="193" font-size="18" fill="#405d70" font-weight="700" text-anchor="end">40.1%   Neither IV</text>
+<text x="36" y="249" font-size="16" fill="#405d70" font-weight="700" text-anchor="start">iv_flag</text>
+<text x="119" y="249" font-size="16" fill="#405d70" font-weight="700" text-anchor="start">Midpoint status</text>
+<text x="453" y="249" font-size="16" fill="#405d70" font-weight="700" text-anchor="start">Fitted IV available</text>
+<text x="924" y="249" font-size="16" fill="#405d70" font-weight="700" text-anchor="end">Rows with fit / total</text>
+<text x="54" y="293" font-size="20" fill="#132f46" font-weight="700" text-anchor="start">2</text>
+<text x="119" y="293" font-size="19" fill="#132f46" font-weight="400" text-anchor="start">No usable midpoint</text>
+<rect x="453" y="279" width="174.000" height="14" rx="3" fill="#deeaee"/>
+<rect x="453" y="279" width="51.918" height="14" rx="3" fill="#00796e"/>
+<text x="710" y="293" font-size="19" fill="#00796e" font-weight="700" text-anchor="end">29.8%</text>
+<text x="924" y="293" font-size="19" fill="#132f46" font-weight="400" text-anchor="end">20,507 / 68,728</text>
+<text x="54" y="348" font-size="20" fill="#132f46" font-weight="700" text-anchor="start">3</text>
+<text x="119" y="348" font-size="19" fill="#132f46" font-weight="400" text-anchor="start">Below model bound</text>
+<rect x="453" y="334" width="174.000" height="14" rx="3" fill="#deeaee"/>
+<rect x="453" y="334" width="172.770" height="14" rx="3" fill="#00796e"/>
+<text x="710" y="348" font-size="19" fill="#00796e" font-weight="700" text-anchor="end">99.3%</text>
+<text x="924" y="348" font-size="19" fill="#132f46" font-weight="400" text-anchor="end">94,782 / 95,457</text>
+<text x="54" y="403" font-size="20" fill="#132f46" font-weight="700" text-anchor="start">5</text>
+<text x="119" y="403" font-size="19" fill="#132f46" font-weight="400" text-anchor="start">Above 500% model price</text>
+<rect x="453" y="389" width="174.000" height="14" rx="3" fill="#deeaee"/>
+<rect x="453" y="389" width="174.000" height="14" rx="3" fill="#00796e"/>
+<text x="710" y="403" font-size="19" fill="#00796e" font-weight="700" text-anchor="end">100.0%</text>
+<text x="924" y="403" font-size="19" fill="#132f46" font-weight="400" text-anchor="end">57 / 57</text>
+<text x="54" y="458" font-size="20" fill="#132f46" font-weight="700" text-anchor="start">6</text>
+<text x="119" y="458" font-size="19" fill="#132f46" font-weight="400" text-anchor="start">No time left</text>
+<rect x="453" y="444" width="174.000" height="14" rx="3" fill="#deeaee"/>
+<rect x="453" y="444" width="0.000" height="14" rx="3" fill="#00796e"/>
+<text x="710" y="458" font-size="19" fill="#00796e" font-weight="700" text-anchor="end">0.0%</text>
+<text x="924" y="458" font-size="19" fill="#132f46" font-weight="400" text-anchor="end">0 / 28,216</text>
+<text x="36" y="504" font-size="17" fill="#405d70" font-weight="400" text-anchor="start">Each row uses its own status count as the denominator. Flag 5 has only 57 observations.</text>
+<text x="36" y="531" font-size="17" fill="#405d70" font-weight="400" text-anchor="start">The fit is a model estimate. Its presence says nothing about execution or forecast accuracy.</text>
+</g></svg>

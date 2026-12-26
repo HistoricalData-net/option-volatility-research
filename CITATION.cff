@@ -1,11 +1,14 @@
 cff-version: 1.2.0
-message: "Please cite this study and credit HistoricalData.net as the data source."
+message: Please cite the software version and credit the data source separately.
 type: software
-title: "SPY midpoint and fitted implied volatility by time to expiration and strike distance, July–December 2022"
+title: SPY midpoint and fitted IV with an SPXW volatility surface in Python
 authors:
-  - name: "HistoricalData.net"
-    website: "https://historicaldata.net/"
-repository-code: "https://github.com/HistoricalData-net/option-volatility-research"
-version: "1.0.0"
-date-released: 2026-12-25
+- name: HistoricalData.net
+  website: https://historicaldata.net/
+repository-code: https://github.com/HistoricalData-net/option-volatility-research
+url: https://github.com/HistoricalData-net/option-volatility-research/releases/tag/v1.1.0
+abstract: Compare midpoint and fitted IV across SPY strikes and expirations. Count missing estimates by midpoint status across
+  127 sessions and visualize six SPXW expirations in Colab.
+version: 1.1.0
+date-released: 2026-12-26
 license: MIT

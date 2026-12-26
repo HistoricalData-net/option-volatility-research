@@ -1,0 +1,165 @@
+{
+  "source": "https://historicaldata.net/file/us_options_sample_2022H2.zip",
+  "sha256": "8b502cce5d47ab28168547d1b0a750a075204bda7d233bb2c4ddfff58c3f9ac5",
+  "first": "2022-07-01",
+  "last": "2022-12-30",
+  "sessions": 127,
+  "unit": "contract-day",
+  "rows_by_root": {
+    "KO": 101062,
+    "SPX": 845643,
+    "SPXW": 1635844,
+    "SPY": 1086492,
+    "TSLA": 625260
+  },
+  "all": {
+    "rows": 4294301,
+    "both": 3514236,
+    "midpoint_only": 61714,
+    "fitted_only": 278706,
+    "neither": 439645,
+    "by_flag": {
+      "0": {
+        "status": "Parity forward",
+        "rows": 3575939,
+        "both": 3514236,
+        "midpoint_only": 61703,
+        "fitted_only": 0,
+        "neither": 0
+      },
+      "1": {
+        "status": "Fallback forward",
+        "rows": 11,
+        "both": 0,
+        "midpoint_only": 11,
+        "fitted_only": 0,
+        "neither": 0
+      },
+      "2": {
+        "status": "No usable midpoint",
+        "rows": 304297,
+        "both": 0,
+        "midpoint_only": 0,
+        "fitted_only": 46255,
+        "neither": 258042
+      },
+      "3": {
+        "status": "Below model bound",
+        "rows": 315461,
+        "both": 0,
+        "midpoint_only": 0,
+        "fitted_only": 230012,
+        "neither": 85449
+      },
+      "4": {
+        "status": "Numerical failure",
+        "rows": 0,
+        "both": 0,
+        "midpoint_only": 0,
+        "fitted_only": 0,
+        "neither": 0
+      },
+      "5": {
+        "status": "Above 500% model price",
+        "rows": 927,
+        "both": 0,
+        "midpoint_only": 0,
+        "fitted_only": 652,
+        "neither": 275
+      },
+      "6": {
+        "status": "No time left",
+        "rows": 97666,
+        "both": 0,
+        "midpoint_only": 0,
+        "fitted_only": 1787,
+        "neither": 95879
+      },
+      "7": {
+        "status": "Missing or unsupported inputs",
+        "rows": 0,
+        "both": 0,
+        "midpoint_only": 0,
+        "fitted_only": 0,
+        "neither": 0
+      }
+    }
+  },
+  "SPY": {
+    "rows": 1086492,
+    "both": 891120,
+    "midpoint_only": 2914,
+    "fitted_only": 115346,
+    "neither": 77112,
+    "by_flag": {
+      "0": {
+        "status": "Parity forward",
+        "rows": 894034,
+        "both": 891120,
+        "midpoint_only": 2914,
+        "fitted_only": 0,
+        "neither": 0
+      },
+      "1": {
+        "status": "Fallback forward",
+        "rows": 0,
+        "both": 0,
+        "midpoint_only": 0,
+        "fitted_only": 0,
+        "neither": 0
+      },
+      "2": {
+        "status": "No usable midpoint",
+        "rows": 68728,
+        "both": 0,
+        "midpoint_only": 0,
+        "fitted_only": 20507,
+        "neither": 48221
+      },
+      "3": {
+        "status": "Below model bound",
+        "rows": 95457,
+        "both": 0,
+        "midpoint_only": 0,
+        "fitted_only": 94782,
+        "neither": 675
+      },
+      "4": {
+        "status": "Numerical failure",
+        "rows": 0,
+        "both": 0,
+        "midpoint_only": 0,
+        "fitted_only": 0,
+        "neither": 0
+      },
+      "5": {
+        "status": "Above 500% model price",
+        "rows": 57,
+        "both": 0,
+        "midpoint_only": 0,
+        "fitted_only": 57,
+        "neither": 0
+      },
+      "6": {
+        "status": "No time left",
+        "rows": 28216,
+        "both": 0,
+        "midpoint_only": 0,
+        "fitted_only": 0,
+        "neither": 28216
+      },
+      "7": {
+        "status": "Missing or unsupported inputs",
+        "rows": 0,
+        "both": 0,
+        "midpoint_only": 0,
+        "fitted_only": 0,
+        "neither": 0
+      }
+    }
+  },
+  "SPY_fitted_vs_ordered_bid_ask_iv": {
+    "comparable": 797283,
+    "outside": 139741
+  }
+}
