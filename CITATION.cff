@@ -10,5 +10,6 @@ url: https://github.com/HistoricalData-net/option-volatility-research/releases/t
 abstract: Compare midpoint and fitted IV across SPY strikes and expirations. Count missing estimates by midpoint status across
   127 sessions and visualize six SPXW expirations in Colab.
 version: 1.1.0
+doi: 10.5281/zenodo.25645672
 date-released: 2026-12-26
 license: MIT

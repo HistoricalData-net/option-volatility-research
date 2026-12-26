@@ -6,7 +6,7 @@ For SPY options with **1–7 calendar days** to expiration, the median absolute 
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HistoricalData-net/option-volatility-research/blob/v1.1.0/spx-surface.ipynb) [Build an SPX volatility surface with Python](spx-surface.ipynb). Choose **Runtime → Run all**. The notebook reads the free samples directly. No local installation or data API key is required.
 
-[Cite this release](CITATION.md) · [BibTeX](citation.bib) · [Version 1.1.0](https://github.com/HistoricalData-net/option-volatility-research/releases/tag/v1.1.0)
+[Cite this release](CITATION.md) · [BibTeX](citation.bib) · [Version 1.1.0](https://github.com/HistoricalData-net/option-volatility-research/releases/tag/v1.1.0) · [DOI 10.5281/zenodo.25645672](https://doi.org/10.5281/zenodo.25645672)
 
 [Explore strike filters in Jupyter](explore.ipynb) · [Download the free options ZIP](https://historicaldata.net/file/us_options_sample_2022H2.zip) · [Results in JSON](results.json) · [Reproduce the study](#reproduce-the-study)
 

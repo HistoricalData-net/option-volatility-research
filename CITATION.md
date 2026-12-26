@@ -1,6 +1,6 @@
 # Cite this release
 
-HistoricalData.net (2026). *SPY midpoint and fitted IV with an SPXW volatility surface in Python* (version 1.1.0) [Computer software]. [GitHub release](https://github.com/HistoricalData-net/option-volatility-research/releases/tag/v1.1.0).
+HistoricalData.net (2026). *SPY midpoint and fitted IV with an SPXW volatility surface in Python* (version 1.1.0) [Computer software]. [GitHub release](https://github.com/HistoricalData-net/option-volatility-research/releases/tag/v1.1.0). [DOI 10.5281/zenodo.25645672](https://doi.org/10.5281/zenodo.25645672).
 
 [Download BibTeX](citation.bib) · [Citation File Format](CITATION.cff) · [Versioned source](https://github.com/HistoricalData-net/option-volatility-research/tree/v1.1.0)
 
@@ -12,6 +12,7 @@ HistoricalData.net (2026). *SPY midpoint and fitted IV with an SPXW volatility s
   month = dec,
   howpublished = {GitHub software release},
   note = {Version 1.1.0},
+  doi = {10.5281/zenodo.25645672},
   url = {https://github.com/HistoricalData-net/option-volatility-research/releases/tag/v1.1.0}
 }
 ```
